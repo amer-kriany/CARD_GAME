@@ -21,7 +21,6 @@ private:
         const glm::vec3& color
     ) const;
 
-    void drawClock(const Shader& shader, float time) const;
     void drawBookshelf(const Shader& shader) const;
     void drawSaturn(const Shader& shader, float time) const;
 };
